@@ -1,0 +1,9 @@
+---
+title: "About"
+---
+
+I am pursuing my B.S. in Statistics and Data Science, B.A. in Public Affairs, and minor in Math at UCLA, with an expected graduation date in June 2027. I am interested in probability, randomness, and the mathematical structures underlying complex systems. I enjoy exploring how statistical theory and quantitative modeling can translate mathematical ideas into impacts that improve systems.
+
+Currently, I am an intern at the Los Angeles Department of Transportation, where I apply predictive modeling to investigate collision risk across areas with varying population densities. Specifically, I work with the negative binomial model and empirical Bayes to explore the relationship between population density and street safety to support data driven approaches to road diet interventions.
+
+[View my Resume](Resume_Suvvari_Siri.pdf)
